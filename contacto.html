@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto — Vivero Raíz</title>
+</head>
+<body>
+
+  <header>
+    <p class="logo">VIVERO RAÍZ</p>
+    <p class="tagline">DESDE 1998</p>
+    <nav>
+      <ul>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="login.html">Ingresar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Contacto</h1>
+    <p>Escribinos por encargos, envíos o asesoramiento. Respondemos dentro de las 48 horas hábiles.</p>
+
+    <section aria-label="Formulario de contacto">
+      <form action="#" method="post">
+        <div>
+          <label for="nombre">Nombre y apellido *</label>
+          <input type="text" id="nombre" name="nombre" required>
+        </div>
+
+        <div>
+          <label for="correo">Correo electrónico *</label>
+          <input type="email" id="correo" name="correo" required>
+        </div>
+
+        <div>
+          <label for="telefono">Teléfono</label>
+          <input type="tel" id="telefono" name="telefono">
+        </div>
+
+        <div>
+          <label for="motivo">Motivo *</label>
+          <select id="motivo" name="motivo" required>
+            <option value="">Elegí un motivo</option>
+            <option value="consulta">Consulta sobre una planta</option>
+            <option value="pedido">Pedido o encargo</option>
+            <option value="envio">Envío</option>
+            <option value="otro">Otro</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="mensaje">Mensaje *</label>
+          <textarea id="mensaje" name="mensaje" rows="6" required></textarea>
+        </div>
+
+        <div>
+          <input type="checkbox" id="novedades" name="novedades">
+          <label for="novedades">Quiero recibir las novedades del vivero</label>
+        </div>
+
+        <button type="submit">Enviar consulta</button>
+      </form>
+    </section>
+
+    <aside aria-label="Dónde estamos">
+      <h2>Dónde estamos</h2>
+      <address>
+        Ruta 25 km 4,5 — Escobar, Buenos Aires<br>
+        <a href="tel:+541144445566">(011) 4444-5566</a> ·
+        <a href="mailto:hola@viveroraiz.com">hola@viveroraiz.com</a>
+      </address>
+
+      <h3>Horarios de atención</h3>
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Día</th>
+            <th scope="col">Horario</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Lunes a viernes</th>
+            <td>9 a 18</td>
+          </tr>
+          <tr>
+            <th scope="row">Sábados</th>
+            <td>9 a 13</td>
+          </tr>
+          <tr>
+            <th scope="row">Domingos</th>
+            <td>Cerrado</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <iframe title="Mapa de ubicación del vivero" src="" width="100%" height="220"></iframe>
+    </aside>
+  </main>
+
+  <footer>
+    <section>
+      <h3>Vivero Raíz</h3>
+      <address>
+        Ruta 25 km 4,5<br>
+        Escobar, Buenos Aires<br>
+        <a href="tel:+541144445566">(011) 4444-5566</a>
+      </address>
+    </section>
+
+    <nav aria-labelledby="secciones-footer">
+      <h3 id="secciones-footer">Secciones</h3>
+      <ul>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="login.html">Ingresar</a></li>
+      </ul>
+    </nav>
+
+    <section>
+      <h3>Horarios</h3>
+      <ul>
+        <li>Lunes a viernes de 9 a 18</li>
+        <li>Sábados de 9 a 13</li>
+        <li>Domingos cerrado</li>
+      </ul>
+    </section>
+
+  </footer>
+
+</body>
+</html>

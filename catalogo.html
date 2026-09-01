@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo — Vivero Raíz</title>
+</head>
+<body>
+
+  <header>
+    <p class="logo">VIVERO RAÍZ</p>
+    <p class="tagline">DESDE 1998</p>
+    <nav>
+      <ul>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="login.html">Ingresar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Catálogo</h1>
+    <p>208 plantas disponibles. Los precios incluyen la maceta.</p>
+
+    <section aria-label="Filtros de búsqueda">
+      <form action="#" method="get">
+        <div>
+          <label for="buscar">Buscar</label>
+          <input type="search" id="buscar" name="buscar">
+        </div>
+
+        <div>
+          <label for="categoria">Categoría</label>
+          <select id="categoria" name="categoria">
+            <option value="todas">Todas</option>
+            <option value="interior">Interior</option>
+            <option value="exterior">Exterior</option>
+            <option value="suculenta">Suculenta</option>
+            <option value="aromatica">Aromática</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="orden">Ordenar por</label>
+          <select id="orden" name="orden">
+            <option value="nombre-az">Nombre (A–Z)</option>
+            <option value="nombre-za">Nombre (Z–A)</option>
+            <option value="precio-asc">Precio (menor a mayor)</option>
+            <option value="precio-desc">Precio (mayor a menor)</option>
+          </select>
+        </div>
+
+        <button type="submit">Filtrar</button>
+      </form>
+    </section>
+
+    <section aria-label="Listado de plantas">
+
+      <article>
+        <img src="imgs/CostillaDeAdan.png" alt="Maceta de costilla de Adán, planta de interior de hojas grandes recortadas">
+        <p>Interior</p>
+        <h2>Costilla de Adán</h2>
+        <p><em>Monstera deliciosa</em></p>
+        <p>$ 12.400</p>
+        <a href="planta.html">Ver ficha →</a>
+      </article>
+
+      <article>
+        <img src="imgs/Lavanda.png" alt="Maceta de lavanda en flor, planta de exterior">
+        <p>Exterior</p>
+        <h2>Lavanda</h2>
+        <p><em>Lavandula angustifolia</em></p>
+        <p>$ 6.900</p>
+        <a href="planta.html">Ver ficha →</a>
+      </article>
+
+      <article>
+        <img src="imgs/CactusBola.png" alt="Maceta de cactus bola, planta suculenta de forma esférica">
+        <p>Suculenta</p>
+        <h2>Cactus bola</h2>
+        <p><em>Echinocactus grusonii</em></p>
+        <p>$ 4.200</p>
+        <a href="planta.html">Ver ficha →</a>
+      </article>
+
+      <article>
+        <img src="imgs/Potus.png" alt="Maceta de potus de hojas verdes colgantes">
+        <p>Interior</p>
+        <h2>Potus</h2>
+        <p><em>Epipremnum aureum</em></p>
+        <p>$ 5.100</p>
+        <a href="planta.html">Ver ficha →</a>
+      </article>
+
+      <article>
+        <img src="imgs/FicusLira.png" alt="Maceta de ficus lira, planta de interior de hojas grandes en forma de violín">
+        <p>Interior</p>
+        <h2>Ficus lira</h2>
+        <p><em>Ficus lyrata</em></p>
+        <p>$ 18.700</p>
+        <a href="planta.html">Ver ficha →</a>
+      </article>
+
+      <article>
+        <img src="imgs/Romero.png" alt="Maceta de romero, planta aromática de exterior">
+        <p>Exterior</p>
+        <h2>Romero</h2>
+        <p><em>Salvia rosmarinus</em></p>
+        <p>$ 3.800</p>
+        <a href="planta.html">Ver ficha →</a>
+      </article>
+
+    </section>
+
+    <nav aria-label="Paginación del catálogo">
+      <ul>
+        <li><a href="catalogo.html?pagina=1">1</a></li>
+        <li><a href="catalogo.html?pagina=2">2</a></li>
+        <li><a href="catalogo.html?pagina=3">3</a></li>
+        <li><a href="catalogo.html?pagina=2">Siguiente →</a></li>
+      </ul>
+    </nav>
+  </main>
+
+  <footer>
+    <section>
+      <h3>Vivero Raíz</h3>
+      <address>
+        Ruta 25 km 4,5<br>
+        Escobar, Buenos Aires<br>
+        <a href="tel:+541144445566">(011) 4444-5566</a>
+      </address>
+    </section>
+
+    <nav aria-labelledby="secciones-footer">
+      <h3 id="secciones-footer">Secciones</h3>
+      <ul>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="login.html">Ingresar</a></li>
+      </ul>
+    </nav>
+
+    <section>
+      <h3>Horarios</h3>
+      <ul>
+        <li>Lunes a viernes de 9 a 18</li>
+        <li>Sábados de 9 a 13</li>
+        <li>Domingos cerrado</li>
+      </ul>
+    </section>
+
+  </footer>
+
+</body>
+</html>
