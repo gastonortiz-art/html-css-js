@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Costilla de Adán — Vivero Raíz</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #26362b;
+      background-color: #ffffff;
+      line-height: 1.5;
+    }
+
+    h1, h2, h3 {
+      color: #1c2e20;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin: 0 0 0.3rem;
+    }
+
+    h2 {
+      font-size: 1.4rem;
+      margin: 2rem 0 0.8rem;
+    }
+
+    p {
+      margin: 0 0 1rem;
+    }
+
+    a {
+      color: #1c2e20;
+    }
+
+    header {
+      padding: 1rem 2rem;
+      border-bottom: 1px solid #e2e6dc;
+    }
+
+    header .logo {
+      margin: 0;
+      font-size: 1.3rem;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    header .tagline {
+      margin: 0 0 0.5rem;
+      font-size: 0.75rem;
+      color: #6b7a6d;
+      letter-spacing: 1px;
+    }
+
+    header nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    header nav li {
+      display: inline-block;
+      margin-right: 1.2rem;
+    }
+
+    header nav a {
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+
+    .volver {
+      display: inline-block;
+      margin-bottom: 1.5rem;
+      font-size: 0.9rem;
+      text-decoration: none;
+    }
+
+    .cientifico {
+      font-style: italic;
+      color: #6b7a6d;
+    }
+
+    .galeria img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 4px;
+    }
+
+    .galeria .principal {
+      max-width: 420px;
+      margin-bottom: 0.8rem;
+    }
+
+    .galeria .miniaturas img {
+      width: 100px;
+      display: inline-block;
+      margin-right: 0.6rem;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin-bottom: 1.5rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 0.6rem 0.8rem;
+      border-bottom: 1px solid #e2e6dc;
+    }
+
+    .etiqueta {
+      display: inline-block;
+      background-color: #eef3ea;
+      color: #1c2e20;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-right: 0.3rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #1c2e20;
+      color: #ffffff;
+      padding: 0.6rem 1.2rem;
+      text-decoration: none;
+      border-radius: 4px;
+      font-size: 0.9rem;
+    }
+
+    footer {
+      margin-top: 3rem;
+      padding: 2rem;
+      background-color: #1c2e20;
+      color: #dfe6df;
+    }
+
+    footer h3 {
+      color: #ffffff;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    footer a {
+      color: #dfe6df;
+    }
+
+    footer ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1.5rem;
+    }
+
+    footer section, footer nav {
+      margin-bottom: 1.5rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <p class="logo">VIVERO RAÍZ</p>
+    <p class="tagline">DESDE 1998</p>
+    <nav>
+      <ul>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="login.html" class="btn">Ingresar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <a href="catalogo.html" class="volver">← Volver al catálogo</a>
+
+    <section class="galeria" aria-label="Galería de fotos de la planta">
+      <img class="principal" src="img/plantas/CostillaDeAdan.png" alt="Costilla de Adán en maceta, vista general de la planta">
+      <div class="miniaturas">
+        <img src="img/plantas/CostillaDeAdan.png" alt="Detalle de las hojas de la costilla de Adán">
+        <img src="img/plantas/CostillaDeAdan.png" alt="Costilla de Adán vista desde arriba">
+      </div>
+    </section>
+
+    <h1>Costilla de Adán</h1>
+    <p class="cientifico">Monstera deliciosa</p>
+
+    <table aria-label="Especificaciones de la planta">
+      <tbody>
+        <tr>
+          <th scope="row">Categoría</th>
+          <td>Interior</td>
+        </tr>
+        <tr>
+          <th scope="row">Luz</th>
+          <td>Media sombra</td>
+        </tr>
+        <tr>
+          <th scope="row">Riego</th>
+          <td>Medio</td>
+        </tr>
+        <tr>
+          <th scope="row">Precio</th>
+          <td>$ 12.400</td>
+        </tr>
+        <tr>
+          <th scope="row">Stock</th>
+          <td>14 unidades</td>
+        </tr>
+        <tr>
+          <th scope="row">Apta para mascotas</th>
+          <td>No</td>
+        </tr>
+        <tr>
+          <th scope="row">Fecha de ingreso</th>
+          <td>12/03/2026</td>
+        </tr>
+        <tr>
+          <th scope="row">Etiquetas</th>
+          <td>
+            <span class="etiqueta">Purificadora</span>
+            <span class="etiqueta">Resistente</span>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Cuidados</h2>
+    <p>Prefiere luz indirecta y no tolera el sol directo, que le quema las hojas. Regar solo cuando la primera capa de tierra esté seca, evitando que el agua se acumule en el plato. Es tóxica para perros y gatos si se ingiere, así que conviene ubicarla fuera de su alcance.</p>
+  </main>
+
+  <footer>
+    <section>
+      <h3>Vivero Raíz</h3>
+      <address>
+        Ruta 25 km 4,5<br>
+        Escobar, Buenos Aires<br>
+        <a href="tel:+541144445566">(011) 4444-5566</a>
+      </address>
+    </section>
+
+    <nav aria-labelledby="secciones-footer">
+      <h3 id="secciones-footer">Secciones</h3>
+      <ul>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="login.html">Ingresar</a></li>
+      </ul>
+    </nav>
+
+    <section>
+      <h3>Horarios</h3>
+      <ul>
+        <li>Lunes a viernes de 9 a 18</li>
+        <li>Sábados de 9 a 13</li>
+        <li>Domingos cerrado</li>
+      </ul>
+    </section>
+
+  </footer>
+
+</body>
+</html>

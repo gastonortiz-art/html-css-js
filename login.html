@@ -4,6 +4,190 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ingresar — Vivero Raíz</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #26362b;
+      background-color: #ffffff;
+      line-height: 1.5;
+    }
+
+    h1, h2 {
+      color: #1c2e20;
+    }
+
+    h1 {
+      font-size: 1.8rem;
+      margin: 0 0 0.3rem;
+    }
+
+    p {
+      margin: 0 0 1rem;
+    }
+
+    a {
+      color: #1c2e20;
+    }
+
+    header {
+      padding: 1rem 2rem;
+      border-bottom: 1px solid #e2e6dc;
+    }
+
+    header .logo {
+      margin: 0;
+      font-size: 1.3rem;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    header .tagline {
+      margin: 0 0 0.5rem;
+      font-size: 0.75rem;
+      color: #6b7a6d;
+      letter-spacing: 1px;
+    }
+
+    header nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    header nav li {
+      display: inline-block;
+      margin-right: 1.2rem;
+    }
+
+    header nav a {
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #1c2e20;
+      color: #ffffff;
+      padding: 0.6rem 1.2rem;
+      text-decoration: none;
+      border-radius: 4px;
+      font-size: 0.9rem;
+    }
+
+    main {
+      max-width: 500px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+
+    aside {
+      background-color: #1c2e20;
+      color: #ffffff;
+      padding: 2rem;
+      border-radius: 6px;
+      margin-bottom: 2rem;
+    }
+
+    aside .logo {
+      color: #ffffff;
+    }
+
+    aside .tagline {
+      color: #a9baab;
+    }
+
+    aside h2 {
+      color: #ffffff;
+      font-size: 1.3rem;
+    }
+
+    aside p {
+      color: #d5ddd6;
+      margin-bottom: 0;
+    }
+
+    [role="alert"] {
+      background-color: #fbe4e4;
+      color: #8a1f1f;
+      padding: 0.8rem 1rem;
+      border-radius: 4px;
+    }
+
+    label {
+      display: block;
+      font-size: 0.75rem;
+      color: #4a5a4c;
+      margin-bottom: 0.3rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    input {
+      font-family: inherit;
+      font-size: 0.9rem;
+      padding: 0.5rem;
+      border: 1px solid #c7c2b5;
+      border-radius: 4px;
+      width: 100%;
+    }
+
+    form > div {
+      margin-bottom: 1rem;
+    }
+
+    .checkbox-row input {
+      width: auto;
+    }
+
+    .checkbox-row label {
+      display: inline;
+      text-transform: none;
+      font-size: 0.9rem;
+    }
+
+    button[type="submit"] {
+      background-color: #1c2e20;
+      color: #ffffff;
+      border: none;
+      padding: 0.6rem 1.4rem;
+      border-radius: 4px;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+
+    footer {
+      margin-top: 2rem;
+      padding: 2rem;
+      background-color: #1c2e20;
+      color: #dfe6df;
+    }
+
+    footer h3 {
+      color: #ffffff;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    footer a {
+      color: #dfe6df;
+    }
+
+    footer ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1.5rem;
+    }
+
+    footer section, footer nav {
+      margin-bottom: 1.5rem;
+    }
+  </style>
 </head>
 <body>
 
@@ -15,7 +199,7 @@
         <li><a href="catalogo.html">Catálogo</a></li>
         <li><a href="nosotros.html">Nosotros</a></li>
         <li><a href="contacto.html">Contacto</a></li>
-        <li><a href="login.html">Ingresar</a></li>
+        <li><a href="login.html" class="btn">Ingresar</a></li>
       </ul>
     </nav>
   </header>
@@ -46,7 +230,7 @@
           <input type="password" id="contrasena" name="contrasena" required>
         </div>
 
-        <div>
+        <div class="checkbox-row">
           <input type="checkbox" id="recordar" name="recordar">
           <label for="recordar">Mantener la sesión abierta</label>
         </div>
